@@ -87,7 +87,7 @@ Door gebruik te maken van beschrijvende kopjes en een duidelijke uitleg kan verw
 
 Door de ankerlink anders vorm te geven kan deze beter matchen met de verwachting van de inwoner. Dit zorgt voor een net iets prettigere ervaring voor de inwoner op de website.
 
-### Design een andere manier om duidelijk onderscheid te maken tussen openingstijden van een fysieke locatie en van de telefoonlijnen
+### Ontwerp een andere manier om duidelijk onderscheid te maken tussen openingstijden van een fysieke locatie en van de telefoonlijnen
 
 De grenzen met wat er met labels mogelijk is, lijkt bereikt. Om een duidelijker onderscheid te maken tussen de twee lijkt het logisch om te kijken naar een ontwerp-oplossing.
 
