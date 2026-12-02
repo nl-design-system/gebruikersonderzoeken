@@ -79,7 +79,11 @@ Gebruik de manier '9.00 - 13.00' om tijd op te schrijven. Mogelijk is dit nog he
 
 Door gebruik te maken van beschrijvende kopjes en een duidelijke uitleg kan verwarring worden voorkomen wat nou het wijkbureau is, en wat nou andere contactpunten zijn.
 
+![De sectie 'Contact met het wijkbureau' met een korte uitleg en de ankerlink 'Bel, stuur een e-mail of kom langs'. Daaronder staan drie andere contactmomenten: Buurtuur Hoograven, Buurtuur Smaragdplein en Wijkinformatiepunt Lunetten, elk met wanneer, hoe laat, waar en wie er aanwezig is.](https://raw.githubusercontent.com/nl-design-system/gebruikersonderzoeken/assets/utrecht-contactblok-tijden__contactblok_004.png)
+
 ### Verbeter de verwachting die de ankerlink schept
+
+![De sectie 'Contact met het wijkbureau' met daaronder de ankerlink 'Bel, stuur een e-mail of kom langs', die naar het contactblok op dezelfde pagina springt.](https://raw.githubusercontent.com/nl-design-system/gebruikersonderzoeken/assets/utrecht-contactblok-tijden__contactblok_003.png)
 
 Door de ankerlink anders vorm te geven kan deze beter matchen met de verwachting van de inwoner. Dit zorgt voor een net iets prettigere ervaring voor de inwoner op de website.
 
@@ -119,11 +123,15 @@ Respondenten worden afgeleid door de informatie over andere buurtbijeenkomsten. 
 
 ### De link naar contactinformatie brengt bezoekers snel naar de relevante informatie
 
+![De sectie 'Contact met het wijkbureau' met daaronder de ankerlink 'Bel, stuur een e-mail of kom langs', die naar het contactblok op dezelfde pagina springt.](https://raw.githubusercontent.com/nl-design-system/gebruikersonderzoeken/assets/utrecht-contactblok-tijden__contactblok_003.png)
+
 De respondenten van de site zien snel de link en klikken erop. Ze zien dan het contactblok en vinden daar de relevante informatie. Dit kost over het algemeen minder dan een minuut.
 
 ### De link naar contactinformatie werkt anders dan de bezoekers verwachten
 
 > "Ik dacht dat het linkje naar een andere pagina zou gaan niet naar beneden op dezelfde"
+
+![De sectie 'Contact met het wijkbureau' met daaronder de ankerlink 'Bel, stuur een e-mail of kom langs', die naar het contactblok op dezelfde pagina springt.](https://raw.githubusercontent.com/nl-design-system/gebruikersonderzoeken/assets/utrecht-contactblok-tijden__contactblok_003.png)
 
 De respondenten verwachten een nieuw tabje of nieuwe pagina als ze op de link drukken. Ze verwachten niet dat ze naar het contactinformatie blok gaan op dezelfde pagina.
 
