@@ -57,7 +57,7 @@ Kan de bezoeker van de site door beschrijvende kopjes en overzichtelijke tijden 
 
 Subvragen:
 
-1. Helpen de beschrijvende kopjes bij het vinden van de juiste informatie? Gebruik je “Telefoon / Bezoekadres / E-mail” of juist “Bellen / Langskomen / Mailen”?
+1. Helpen de beschrijvende kopjes bij het vinden van de juiste informatie? Gebruik je 'Telefoon / Bezoekadres / E-mail' of juist 'Bellen / Langskomen / Mailen'?
 2. Wat is de beste manier om tijd op te schrijven? 9 uur, 09.00 of 9:00?
 3. Helpt 'U kunt bellen:' boven de tijden om aan te geven dat deze tijden over de openingstijden van het Klant Contact Centrum (KKC) gaan?
 
