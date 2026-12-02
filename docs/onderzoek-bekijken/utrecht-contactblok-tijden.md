@@ -5,7 +5,7 @@ hide_table_of_contents: false
 sidebar_label: Contactblok tijden en labels tijden
 pagination_label: Contactblok tijden en labels tijden
 description: Kan de bezoeker van de site door beschrijvende kopjes en overzichtelijke tijden in het contactblok snel en met vertrouwen de juiste informatie vinden over openingstijden van de locatie en telefonie?
-summary: Er is op het gebied van het vinden van informatie geen significant verschil tussen de twee verschillende versies van labels en de twee verschillende versies van tijdnotatie. De uitgesproken voorkeur van de bezoeker gaat naar dew bestaande versie van de labels en naar de uitgeschreven versie van de tijd ('9.00 - 13.00'). De link naar contactinformatie brengt bezoekers snel naar de relevante informatie, maar werkt anders dan de bezoekers verwachten.
+summary: Er is op het gebied van het vinden van informatie geen significant verschil tussen de twee verschillende versies van labels en de twee verschillende versies van tijdnotatie. De uitgesproken voorkeur van de bezoeker gaat naar de bestaande versie van de labels en naar de uitgeschreven versie van de tijd ('9.00 - 13.00'). De link naar contactinformatie brengt bezoekers snel naar de relevante informatie, maar werkt anders dan de bezoekers verwachten.
 keywords:
   - utrecht
   - gebruikersonderzoek
