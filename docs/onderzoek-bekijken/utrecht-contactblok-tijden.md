@@ -133,7 +133,7 @@ De respondenten verwachten dat onderaan de pagina de contactinformatie staat. Al
 
 ## Wat is er mee gedaan?
 
-We nemen deze informatie mee in ons besluit over in hoeverre we het contactinformatieblok op de website van utrecht.nl willen aanpassen. Tijdens het redesign van Utrecht.nl houden we rekening met de noodzaak van het duidelijk maken van het verschul tussen de openingstijden van een fysieke locatie en de telefoonlijnen.
+We nemen deze informatie mee in ons besluit over in hoeverre we het contactinformatieblok op de website van utrecht.nl willen aanpassen. Tijdens het redesign van Utrecht.nl houden we rekening met de noodzaak van het duidelijk maken van het verschil tussen de openingstijden van een fysieke locatie en de telefoonlijnen.
 
 ## Opzet onderzoek
 
