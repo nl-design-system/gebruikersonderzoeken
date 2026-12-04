@@ -153,7 +153,7 @@ MijnOverheid Zakelijk is een langer lopend traject. Er vindt continu gebruikerso
 
 ## Opzet onderzoek
 
-Dit onderzoek is uitgevoerd als een **kwalitatieve usabilitytest ** in twee testrondes (rapid delivery loop):
+Dit onderzoek is uitgevoerd als een **kwalitatieve usabilitytest** in twee testrondes (rapid delivery loop):
 
 - **Testronde 1:** Drie ondernemers testten **prototype 1** (24 april 2026).
 - **Testronde 2:** Drie nieuwe ondernemers testten **prototype 2** (29 april 2026), waarbij de inzichten uit ronde 1 waren verwerkt.
