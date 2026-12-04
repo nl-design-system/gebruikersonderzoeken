@@ -97,6 +97,14 @@ Uit het onderzoek komen de volgende **hoofdpunten** naar voren:
 
 **1. Zichtbaarheid en indeling:**
 
+Prototype 1:
+
+![Homepage van MijnOverheid Zakelijk met actualiteiten per categorie en een uitgelichte WBSO-regeling.](https://raw.githubusercontent.com/nl-design-system/gebruikersonderzoeken/assets/logius_moza_actualiteiten-homepage-prototype-1.png)
+
+Prototype 2:
+
+![Homepage van MijnOverheid Zakelijk met aparte kaarten voor subsidies, wetgeving en buurtberichten.](https://raw.githubusercontent.com/nl-design-system/gebruikersonderzoeken/assets/logius_moza_actualiteiten-homepage-prototype-2.png)
+
 - In het eerste prototype zagen ondernemers **niet direct** dat er drie soorten Actualiteiten zijn (Subsidies en financiering, Wet- en regelgeving, Berichten over uw buurt). Hierdoor kreeg de bovenste Actualiteit (Subsidies en financiering) onevenredig veel aandacht.
 - In het tweede prototype was de indeling **duidelijker**, maar het linkermenu werd door één respondent als te lang ervaren.
 - **Advies:** Maak de indeling van de Actualiteiten **direct zichtbaar** op de homepage en creëer meer hiërarchie in het menu.​⁠⁠​​​​​​​​⁠​⁠​⁠​⁠⁠​​⁠​​⁠⁠​​​⁠​​​​​⁠​⁠​​⁠⁠​⁠​⁠​​​​​⁠​⁠​​⁠​​
@@ -107,6 +115,8 @@ Uit het onderzoek komen de volgende **hoofdpunten** naar voren:
 - **Advies:** Voeg een **zoekbalk** toe en overweeg filtering op onderwerpen, zoals op de website van RVO.​⁠⁠​​​​​​​​⁠​⁠​⁠​⁠⁠​​⁠​​⁠⁠​​​⁠​​​​​⁠​⁠​​⁠⁠​⁠​⁠​​​​​⁠​⁠​​⁠​​⁠
 
 **3. Doorverwijzing naar bronnen:**
+
+![Subsidiedetail in MijnOverheid Zakelijk, met groen omlijnde acties voor bewaren, delen, verbergen en doorklikken naar RVO.](https://raw.githubusercontent.com/nl-design-system/gebruikersonderzoeken/assets/logius_moza_actualiteiten-bronnen.png)
 
 - Ondernemers begrijpen dat ze voor meer informatie worden doorverwezen naar de bronwebsite (bijvoorbeeld RVO). In het eerste prototype was de overgang tussen MOZa en de bronwebsite **niet altijd duidelijk**.
 - **Advies:** Maak de link naar de bron **explicieter**, bijvoorbeeld met een duidelijke tekst en icoon, zodat gebruikers weten dat ze MOZa verlaten.​⁠⁠​​​​​​​​⁠​⁠​⁠​⁠⁠​​⁠​​⁠⁠​​​⁠​​​​​⁠​⁠​​⁠⁠​⁠​⁠​​​​​⁠​⁠​​
@@ -139,7 +149,7 @@ Uit het onderzoek komen de volgende **hoofdpunten** naar voren:
 
 ## Wat is er mee gedaan?
 
-MijnOverheid Zakelijk is een langer lopend traject. Er vindt continu gebruikersonderzoek plaats. De inzichten uit onderzoek worden steeds meegenomen in de volgende ontwikkelingen. De inzichten uit dit onderzoek zijn verwerkt in **prototype 2** en zullen worden meegenomen in de verdere ontwikkeling van de Actualiteiten in MijnOverheid Zakelijk.
+MijnOverheid Zakelijk is een langer lopend traject. Er vindt continu gebruikersonderzoek plaats.
 
 ## Opzet onderzoek
 
